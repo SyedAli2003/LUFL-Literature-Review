@@ -1,61 +1,91 @@
-
 # Literature Review: Lower- and Upper-Bounded Facility Location (LUFL)
 
-This repository maintains a comprehensive record of the literature reviewed as part of my minor research project undertaken during the M.Sc. Computer Science programme at the Department of Computer Science, University of Delhi.
+**Syed Mohd Ali Kamil**  
+M.Sc. Computer Science — Department of Computer Science, University of Delhi
 
-## Research Overview
+This repository is a literature review tracker for the minor research project on Lower- and Upper-Bounded Facility Location (LUFL). It records the bibliographic details, main research contributions, and reading status of sources relevant to approximation algorithms for facility location and constrained clustering.
 
-The research focuses on the Lower- and Upper-Bounded Facility Location (LUFL) problem, with particular emphasis on the design and analysis of approximation algorithms, existing theoretical guarantees, and the identification of unresolved research questions.
+## Research focus
 
-The scope of the literature review encompasses foundational and contemporary research on facility location, constrained clustering, and relevant approximation techniques.
+Design and analysis of approximation algorithms for facility location with simultaneous lower and upper load constraints.
 
-## Scope of Literature Review
+## Literature coverage
 
-- Uncapacitated Facility Location (UFL)
-- Capacitated Facility Location (CFL)
-- Lower-Bounded Facility Location (LBFL)
-- Lower- and Upper-Bounded Facility Location (LUFL)
-- Universal Facility Location
-- Capacitated and Constrained Clustering
-- Approximation Algorithms and Techniques
-- Relevant Surveys and Textbooks
+| Research area |
+|---:|
+| Foundations of facility location |
+| Uncapacitated Facility Location (UFL) |
+| Capacitated Facility Location (CFL) |
+| Lower-Bounded Facility Location (LBFL) and related variants |
+| Lower- and Upper-Bounded Facility Location (LUFL) |
+| Universal Facility Location |
+| Capacitated, balanced and constrained clustering |
+| Approximation techniques, local search and LP rounding |
+| Surveys and textbooks |
 
-## Literature Search Methodology
+## Literature index
 
-The literature is selected based on its relevance to the research problem, theoretical contributions, approximation guarantees, algorithmic techniques, and limitations of existing approaches.
+The table includes candidate sources as well as reviewed literature. The status column distinguishes them: an entry is not a claim that the source has been reviewed. Some related problems are grouped with their closest category, rather than being counted twice. Conference, preprint and journal versions of a single work count as one source.
 
-The review employs keyword-based literature searches, backward citation searching, and forward citation searching to identify foundational and contemporary research.
+| No. | Title | Author(s) | Year | Publication venue | Research area | Main contribution | Reading priority | Review status | Source |
+|---:|---|---|---:|---|---|---|---|---|---|
+| 1 | A Heuristic Program for Locating Warehouses | A. A. Kuehn; M. J. Hamburger | 1963 | Management Science | Foundations | Early computational heuristic for selecting warehouse locations. | Background | To review | [Publication](https://www.jstor.org/stable/2627368) |
+| 2 | Optimum Locations of Switching Centers and the Absolute Centers and Medians of a Graph | S. L. Hakimi | 1964 | Operations Research | Foundations | Introduces graph-theoretic absolute centers and medians. | Background | To review | [Publication](https://ideas.repec.org/a/inm/oropre/v12y1964i3p450-459.html) |
+| 3 | Plant Location Under Economies-of-Scale—Decentralization and Computation | A. S. Manne | 1964 | Management Science | Foundations | Studies plant location under economies of scale. | Background | To review | [Publication](https://doi.org/10.1287/mnsc.11.2.213) |
+| 4 | Optimum Distribution of Switching Centers in a Communication Network and Some Related Graph Theoretic Problems | S. L. Hakimi | 1965 | Operations Research | Foundations | Develops network location models for selecting multiple service centers. | Background | To review | [Publication](https://doi.org/10.1287/opre.13.3.462) |
+| 5 | A Branch-Bound Algorithm for Plant Location | M. A. Efroymson; T. L. Ray | 1966 | Operations Research | Foundations | Presents a branch-and-bound approach to plant location. | Background | To review | [Publication](https://ideas.repec.org/a/inm/oropre/v14y1966i3p361-368.html) |
+| 6 | Approximation Algorithms for Facility Location Problems (Extended Abstract) | D. B. Shmoys; É. Tardos; K. Aardal | 1997 | STOC | UFL | Early constant-factor LP-based approximation framework for metric facility location. | High | To review | [Publication](https://doi.org/10.1145/258533.258600) |
+| 7 | Greedy Strikes Back: Improved Facility Location Algorithms | S. Guha; S. Khuller | 1999 | Journal of Algorithms | UFL | Improves UFL approximation guarantees using greedy techniques; establishes hardness results. | Medium | To review | [Publication](https://doi.org/10.1006/jagm.1998.0993) |
+| 8 | Improved Approximation Algorithms for the Uncapacitated Facility Location Problem | F. A. Chudak; D. B. Shmoys | 2003 | SIAM Journal on Computing | UFL | LP decomposition and randomized rounding give a (1+2/e)-approximation. | Medium | To review | [Publication](https://doi.org/10.1137/S0097539703405754) |
+| 9 | Greedy Facility Location Algorithms Analyzed Using Dual Fitting with Factor-Revealing LP | K. Jain; M. Mahdian; E. Markakis; A. Saberi; V. V. Vazirani | 2003 | Journal of the ACM | UFL | Analyzes two greedy algorithms with approximation factors 1.861 and 1.61. | Medium | To review | [Publication](https://www.math.cmu.edu/~jvera/informs/facloc/jacm.pdf) |
+| 10 | An Optimal Bifactor Approximation Algorithm for the Metric Uncapacitated Facility Location Problem | J. Byrka; K. Aardal | 2010 | SIAM Journal on Computing | UFL | Develops LP-rounding/bifactor bounds yielding a 1.5 approximation. | Medium | To review | [Publication](https://doi.org/10.1137/070708901) |
+| 11 | A 1.488 Approximation Algorithm for the Uncapacitated Facility Location Problem | S. Li | 2013 | Information and Computation | UFL | Improves the metric UFL approximation to 1.488 via randomized parameter selection. | High | To review | [Publication](https://doi.org/10.1016/j.ic.2012.01.007) |
+| 12 | Analysis of a Local Search Heuristic for Facility Location Problems | M. R. Korupolu; C. G. Plaxton; R. Rajaraman | 2000 | Journal of Algorithms | CFL | Analyzes local search for several variants, including constant-factor uniform CFL. | High | To review | [Publication](https://doi.org/10.1006/jagm.2000.1100) |
+| 13 | Facility Location with Nonuniform Hard Capacities | M. Pál; É. Tardos; T. Wexler | 2001 | FOCS | CFL | Establishes an early constant approximation for hard nonuniform capacities. | High | To review | [Publication](https://dblp.org/rec/conf/focs/PalTW01.html) |
+| 14 | Improved Approximation Algorithms for Capacitated Facility Location Problems | F. A. Chudak; D. P. Williamson | 2005 | Mathematical Programming | CFL | Simplifies and improves analysis of local search for uniform CFL. | Medium | To review | [Publication](https://people.orie.cornell.edu/dpw/papers/facloc.pdf) |
+| 15 | A Multiexchange Local Search Algorithm for the Capacitated Facility Location Problem | J. Zhang; B. Chen; Y. Ye | 2005 | Mathematics of Operations Research | CFL | Introduces multi-facility exchanges in local search for hard CFL. | High | To review | [Publication](https://doi.org/10.1287/moor.1040.0125) |
+| 16 | A 5-Approximation for Capacitated Facility Location | M. Bansal; N. Garg; N. Gupta | 2012 | ESA | CFL | Improves the local-search approximation factor for hard capacitated facility location. | Core | To review | [Publication](https://doi.org/10.1007/978-3-642-33090-2_13) |
+| 17 | A 3-Approximation Algorithm for the Facility Location Problem with Uniform Capacities | A. Aggarwal; A. Louis; M. Bansal; N. Garg; N. Gupta; S. Gupta; S. Jain | 2013 | Mathematical Programming | CFL | Develops improved local-search approximation for uniform capacitated facility location. | Core | To review | [Publication](https://repository.ias.ac.in/101258/) |
+| 18 | LP-Based Algorithms for Capacitated Facility Location | H.-C. An; M. Singh; O. Svensson | 2017 | SIAM Journal on Computing | CFL | Uses a strengthened LP to obtain a true constant-factor approximation for hard CFL. | High | To review | [Publication](https://doi.org/10.1137/151002320) |
+| 19 | LP-Based Approximation for Uniform Capacitated Facility Location Problem | S. Grover; N. Gupta; S. Khuller | 2022 | Discrete Optimization | CFL | Rounds the standard LP with constant cost factor and (1+ε) capacity violation. | Core | To review | [Publication](https://doi.org/10.1016/j.disopt.2022.100723) |
+| 20 | Building Steiner Trees with Incomplete Global Knowledge | D. R. Karger; M. Minkoff | 2000 | FOCS | LBFL | Introduces minimum-load facility location within a network-design problem; bicriteria approximation. | High | To review | [Publication](https://people.csail.mit.edu/karger/Papers/maybecast.pdf) |
+| 21 | A Constant Factor Approximation for the Single Sink Edge Installation Problem | S. Guha; A. Meyerson; K. Munagala | 2009 | SIAM Journal on Computing | LBFL | Uses a load-balanced facility location subproblem with relaxed lower bounds. | High | To review | [Publication](https://scholars.duke.edu/publication/789833) |
+| 22 | Lower-Bounded Facility Location | Z. Svitkina | 2010 | ACM Transactions on Algorithms | LBFL | Provides the first true constant-factor approximation for uniform LBFL (448). | Core | To review | [Publication](https://doi.org/10.1145/1824777.1824789) |
+| 23 | Improved Approximation Guarantees for Lower-Bounded Facility Location | S. Ahmadian; C. Swamy | 2013 | WAOA 2012 proceedings | LBFL | Improves uniform LBFL to an expected 82.6 approximation through a reduction to capacity-discounted facility location. | Core | To review | [Publication](https://www.math.uwaterloo.ca/~cswamy/papers/lbfl.pdf) |
+| 24 | On Facility Location with General Lower Bounds | S. Li | 2019 | SODA | LBFL | First constant-factor approximation for LBFL with nonuniform lower bounds via reductions to CFL. | Core | To review | [Publication](https://doi.org/10.1137/1.9781611975482.138) |
+| 25 | Approximation Algorithms for the Lower-Bounded k-Median and Its Generalizations | L. Han; C. Hao; C. Wu; Z. Zhang | 2020 | COCOON | LBFL / lower-bounded clustering | Studies approximation algorithms for lower-bounded k-median and related models. | High | To review | [Publication](https://dblp.org/rec/conf/cocoon/HanHWZ20) |
+| 26 | A Constant Factor Approximation for Lower-Bounded k-Median | Y. Guo; J. Huang; Z. Zhang | 2020 | TAMC | LBFL / lower-bounded clustering | Reduces lower-bounded k-median to CFL, obtaining a (516+ε)-approximation. | Medium | To review | [Publication](https://doi.org/10.1007/978-3-030-59267-7_11) |
+| 27 | Approximating Connected Facility Location with Lower and Upper Bounds via LP Rounding | Z. Friggstad; M. Rezapour; M. R. Salavatipour | 2016 | SWAT | LUFL | LP rounding with Voronoi clustering gives constant-cost bicriteria approximations for lower- and upper-bounded (including connected) facility location. | Core | To review | [Publication](https://doi.org/10.4230/LIPIcs.SWAT.2016.1) |
+| 28 | Respecting Lower Bounds in Uniform Lower and Upper Bounded Facility Location Problem | N. Gupta; S. Grover; R. Dabas | 2026 | Theoretical Computer Science | LUFL | Constant-cost approximation for uniform LUFL preserving lower bounds and allowing upper loads up to (5/2)U. | Core | To review | [Publication](https://doi.org/10.1016/j.tcs.2026.115803) |
+| 29 | EL-Clustering: Combining Upper- and Lower-Bounded Clusterings for Equitable Load Constraints | R. Dabas; N. Gupta; R. Bhardwaj; S. Grover | 2025 | Transactions on Machine Learning Research | LUFL / equitable-load clustering | Combines lower- and upper-bounded solutions; Appendix B extends the approach to facility location, preserving lower bounds with factor-2 upper violation under the stated assumptions. | Core | To review | [Publication](https://openreview.net/forum?id=EkjDfnJ1gU) |
+| 30 | Universal Facility Location | M. Mahdian; M. Pál | 2003 | ESA | Universal facility location | Models facility opening costs as functions of supplied capacity and gives a local-search approximation. | High | To review | [Publication](https://doi.org/10.1007/978-3-540-39658-1_38) |
+| 31 | From Stars to Comets: Improved Local Search for Universal Facility Location | J. Vygen | 2007 | Operations Research Letters | Universal facility location | Improves the approximation factor to 6.702 using extended local moves. | High | To review | [Publication](https://doi.org/10.1016/j.orl.2006.08.004) |
+| 32 | A 5-Approximation for Universal Facility Location | M. Bansal; N. Garg; N. Gupta | 2018 | FSTTCS | Universal facility location | Gives a 5-approximation via add, open and close operations, avoiding expensive multi-operations. | Core | To review | [Publication](https://doi.org/10.4230/LIPIcs.FSTTCS.2018.24) |
+| 33 | Approximation Schemes for Clustering with Outliers | Z. Friggstad; K. Khodamoradi; M. Rezapour; M. R. Salavatipour | 2018 | SODA | Capacitated and constrained clustering | Multi-swap local search yields approximation schemes with outliers in doubling and minor-free graph metrics; bicriteria k-median/k-means results. | High | Read (depth not specified) | [Publication](https://arxiv.org/abs/1707.04295) |
+| 34 | Capacitated Center Problems with Two-Sided Bounds and Outliers | H. Ding; L. Hu; L. Huang; J. Li | 2017 | WADS | Capacitated and constrained clustering | Studies center objectives under simultaneous lower and upper capacities, with or without outliers. | High | To review | [Publication](https://arxiv.org/abs/1702.07435) |
+| 35 | On Uniform Capacitated k-Median Beyond the Natural LP Relaxation | S. Li | 2015 | SODA | Capacitated and constrained clustering | Uses stronger LP techniques to handle uniform capacities and facility cardinality. | High | To review | [Publication](https://www.cse.buffalo.edu/~shil/papers/CKM-SODA2015.pdf) |
+| 36 | Constant Approximation for Capacitated k-Median with (1+ε)-Capacity Violation | H. G. Demirci; S. Li | 2016 | ICALP | Capacitated and constrained clustering | Configuration LP produces constant-factor cost and (1+ε) capacity violation. | High | To review | [Publication](https://arxiv.org/abs/1603.02324) |
+| 37 | Balanced Clustering: A Uniform Model and Fast Algorithm | W. Lin; Z. He; M. Xiao | 2019 | IJCAI | Capacitated and constrained clustering | Uses size-balancing regularization in a squared-distance clustering objective. | Medium | To review | [Publication](https://www.ijcai.org/Proceedings/2019/414) |
+| 38 | Randomized Rounding: A Technique for Provably Good Algorithms and Algorithmic Proofs | P. Raghavan; C. D. Thompson | 1987 | Combinatorica | Approximation techniques | Develops randomized rounding as a general approximation paradigm. | Medium | To review | [Publication](https://research.google/pubs/randomized-rounding-a-technique-for-provably-good-algorithms-and-algorithmic-proofs/) |
+| 39 | An Approximation Algorithm for the Generalized Assignment Problem | D. B. Shmoys; É. Tardos | 1993 | Mathematical Programming | Approximation techniques | Rounds assignment LPs with controlled machine-load violation. | High | To review | [Publication](https://www.cs.cornell.edu/people/eva/Approx.Algorithm.Generalized.Assignment.Prob.pdf) |
+| 40 | A General Approximation Technique for Constrained Forest Problems | M. X. Goemans; D. P. Williamson | 1995 | SIAM Journal on Computing | Approximation techniques | Develops a primal-dual framework for constrained forest problems; relevant to path-partition tools cited in the project notes. | High | To review | [Publication](https://doi.org/10.1137/S0097539793242618) |
+| 41 | Approximation Algorithms for Metric Facility Location and k-Median Problems Using the Primal-Dual Schema and Lagrangian Relaxation | K. Jain; V. V. Vazirani | 2001 | Journal of the ACM | Approximation techniques | Develops primal-dual and Lagrangian techniques giving factors 3 for UFL and 6 for k-median. | High | To review | [Publication](https://ics.uci.edu/~vazirani/k-median.pdf) |
+| 42 | A Constant-Factor Approximation Algorithm for the k-Median Problem | M. Charikar; S. Guha; É. Tardos; D. B. Shmoys | 2002 | Journal of Computer and System Sciences | Approximation techniques | First constant approximation for metric k-median; ratio 6 2/3. | Medium | To review | [Publication](https://doi.org/10.1006/jcss.2002.1882) |
+| 43 | Local Search Heuristics for k-Median and Facility Location Problems | V. Arya; N. Garg; R. Khandekar; A. Meyerson; K. Munagala; V. Pandit | 2004 | SIAM Journal on Computing | Approximation techniques | Establishes locality-gap results for single- and multi-swap local search. | Core | To review | [Publication](https://www.cse.iitd.ernet.in/~pandit/lsearchSICOMP.pdf) |
+| 44 | Improved Combinatorial Algorithms for Facility Location Problems | M. Charikar; S. Guha | 2005 | SIAM Journal on Computing | Approximation techniques | Combines greedy improvement, cost scaling and primal-dual methods. | Medium | To review | [Publication](https://doi.org/10.1137/S0097539701398594) |
+| 45 | An Overview of Representative Problems in Location Research | M. L. Brandeau; S. S. Chiu | 1989 | Management Science (survey) | Surveys and textbooks | Surveys representative facility and network location formulations. | Background | To review | [Publication](https://ideas.repec.org/a/inm/ormnsc/v35y1989i6p645-674.html) |
+| 46 | Approximation Algorithms | V. V. Vazirani | 2001 | Springer (book; first hardcover edition) | Surveys and textbooks | Reference for combinatorial, LP-rounding, primal-dual and hardness techniques. | Background | To review | [Publication](https://link.springer.com/book/10.1007/978-3-662-04565-7) |
+| 47 | Facility Location: Applications and Theory | Z. Drezner; H. W. Hamacher (eds.) | 2002 | Springer (edited book) | Surveys and textbooks | Background on location analysis, optimization models and applications. | Background | To review | [Publication](https://link.springer.com/book/9783540421726) |
+| 48 | The Design of Approximation Algorithms | D. P. Williamson; D. B. Shmoys | 2011 | Cambridge University Press (book) | Surveys and textbooks | Algorithm design and proof techniques, including LP rounding and primal-dual methods. | Background | To review | [Publication](https://www.cambridge.org/core/books/design-of-approximation-algorithms/88E0AEAEFF2382681A103EEA572B83C6) |
+| 49 | A Survey of Constrained Clustering | D. Dinler; M. K. Tural | 2016 | Unsupervised Learning Algorithms (Springer book chapter) | Surveys and textbooks | Reviews types of constraints and algorithmic approaches to constrained clustering. | Medium | To review | [Publication](https://open.metu.edu.tr/handle/11511/72379) |
+| 50 | A Survey of Approximation Algorithms for the Universal Facility Location Problem | H. Xiao; J. Zhang; Z. Zhang; W. Li | 2025 | Mathematics (survey) | Surveys and textbooks | Collects facility-location variants, algorithm families and approximation guarantees; useful as a bibliography map. | High | To review | [Publication](https://doi.org/10.3390/math13071023) |
 
-## Reviewed Literature
+## Review status
 
-The following table documents the academic sources examined during the course of this research.
+- **To review:** Identified as relevant; review not yet confirmed.
+- **Screened:** Abstract, introduction and principal findings examined.
+- **Reviewed:** Problem formulation, main results, algorithmic approach and relevant limitations examined.
+- **Studied in depth:** Detailed algorithmic steps, proofs and theoretical guarantees examined.
+- **Read (depth not specified):** Reading confirmed, but level of review has not been specified.
 
-| S. No. | Title | Author(s) | Year | Publication Venue | Research Area | Main Contribution | Review Depth | Source |
-|:------:|-------|-----------|:----:|-------------------|---------------|-------------------|--------------|:------:|
-| 1 | | | | | | | | |
-| 2 | | | | | | | | |
-| 3 | | | | | | | | |
-
-## Classification of Review Depth
-
-The depth of examination of each source is classified as follows:
-
-- **Screened:** Examination of the abstract, introduction, and principal results.
-- **Reviewed:** Examination of the problem formulation, main contributions, algorithmic approach, and relevant limitations.
-- **Studied in Depth:** Detailed examination of the algorithms, mathematical proofs, lemmas, and theoretical guarantees.
-
-## Bibliography
-
-The bibliographic records of the reviewed literature are maintained in [references.bib](references.bib).
-
-## Author
-
-**Syed Mohd Ali Kamil**
-
-M.Sc. Computer Science  
-Department of Computer Science  
-University of Delhi
-
-## Academic Notice
-
-This repository is maintained for academic and research purposes and serves as supplementary material to the minor project report. All publications referenced herein belong to their respective authors and publishers.
+Priorities reflect suggested relevance to the LUFL project, not the overall quality of the work. Core papers are the most relevant starting points; background sources can be consulted by topic or chapter.
